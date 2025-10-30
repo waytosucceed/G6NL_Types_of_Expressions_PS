@@ -1,0 +1,233 @@
+{
+  "heading": "Types of Expression",
+  "topics": [
+    {
+        "heading": "Types of Expression",
+        "questions": [
+  {
+    "questionNo": 1,
+    "question": ["What type of expression is:<br> 7m² + 5m − 2?"],
+    "options": [
+      {"text": "Monomial"},
+      {"text": "Binomial"},
+      {"text": "Trinomial"},
+      {"text": "Constant"}
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 2,
+    "question": ["Multiply and simplify: 4x² × 3x"],
+    "options": [
+      {"text": "12x³"},
+      {"text": "7x²"},
+      {"text": "4x³"},
+      {"text": "12x²"}
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 3,
+    "question": ["Write as a monomial: 5a²b × 2ab²"],
+    "options": [
+      {"text": "10a²b²"},
+      {"text": "10a³b³"},
+      {"text": "7a³b³"},
+      {"text": "10a²b³"}
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 4,
+    "question": ["What is the constant term in this expression: <br>6x − 3 + 2x + 8"],
+    "options": [
+      {"text": "6"},
+      {"text": "−3"},
+      {"text": "5"},
+      {"text": "−11"}
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 5,
+    "question": ["Simplify and find the coefficient of x:<br> 4x − 8 + x"],
+    "options": [
+      {"text": "5"},
+      {"text": "4"},
+      {"text": "1"},
+      {"text": "3"}
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 6,
+    "question": ["Two students simplify: 2x² + x − 3 + 4x² − x.<br> Nina: It becomes a trinomial. <br>Tariq: No, it simplifies to a monomial. Who is correct?"],
+    "options": [
+      {"text": "Only Nina"},
+      {"text": "Only Tariq"},
+      {"text": "Both"},
+      {"text": "None"}
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 7,
+    "question": ["Expression: 2x² − x + 3 + x − x² − 3. Who simplified it correctly?<br> Lana: It becomes a monomial. <br>Ayaan: It simplifies to a binomial.<br> Dev: It’s a trinomial."],
+    "options": [
+      {"text": "Lana"},
+      {"text": "Ayaan"},
+      {"text": "Dev"},
+      {"text": "None"}
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 8,
+    "question": ["What kind of expression is: a + b + c + d"],
+    "options": [
+      {"text": "Monomial"},
+      {"text": "Binomial"},
+      {"text": "Trinomial"},
+      {"text": "Polynomial"}
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 9,
+    "question": ["Students simplify: 5m + 2m − 4.<br> Neel: It’s a monomial. <br>Aarushi: It’s a binomial. <br>Vedant: It’s a trinomial. Who is correct?"],
+    "options": [
+      {"text": "Neel"},
+      {"text": "Aarushi"},
+      {"text": "Vedant"},
+      {"text": "None"}
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 10,
+    "question": ["Expression: 2x² + 3x² − x + 5.<br> What is the coefficient of x² after simplifying the above expression?"],
+    "options": [
+      {"text": "3"},
+      {"text": "2"},
+      {"text": "6"},
+      {"text": "5"}
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 11,
+    "question": ["Which of the following is a monomial?"],
+    "options": [
+      {"text": "3a + 2"},
+      {"text": "7a²"},
+      {"text": "a² + a + 4"},
+      {"text": "2a − 5"}
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 12,
+    "question": ["Which of these is a binomial?"],
+    "options": [
+      {"text": "b² + 5"},
+      {"text": "9b³ − 4b"},
+      {"text": "2b² + 3b + 1"},
+      {"text": "Both A and B"}
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 13,
+    "question": ["Which expression is a trinomial?"],
+    "options": [
+      {"text": "c² + c + 2"},
+      {"text": "c + 3"},
+      {"text": "5c²"},
+      {"text": "8c − 1"}
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 14,
+    "question": ["Which of the following is only a constant?"],
+    "options": [
+      {"text": "4"},
+      {"text": "7n"},
+      {"text": "9n² + 1"},
+      {"text": "n³"}
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 15,
+    "question": ["What type of expression is:<br> 6p³ + 4p² − p + 3?"],
+    "options": [
+      {"text": "Monomial"},
+      {"text": "Binomial"},
+      {"text": "Trinomial"},
+      {"text": "Polynomial"}
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 16,
+    "question": ["A binomial always has:"],
+    "options": [
+      {"text": "One term"},
+      {"text": "Two terms"},
+      {"text": "Three terms"},
+      {"text": "Four terms"}
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 17,
+    "question": ["Express the following as a monomial:<br> 4m²n × mn"],
+    "options": [
+      {"text": "4m³n²"},
+      {"text": "4m²n²"},
+      {"text": "4mn²"},
+      {"text": "4m³n"}
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 18,
+    "question": ["Write the following expression as a monomial:<br> 5p²q × pq²"],
+    "options": [
+      {"text": "5p³q"},
+      {"text": "5p²q²"},
+      {"text": "5p³q²"},
+      {"text": "5p³q³"}
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 19,
+    "question": ["Simplify and express as a single term: <br>3r³s × 2rs²"],
+    "options": [
+      {"text": "5r³s³"},
+      {"text": "6r³s³"},
+      {"text": "6r⁴s³"},
+      {"text": "6r⁴s²"}
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 20,
+    "question": ["Express the product as one monomial:<br> 7t²u³ × 2tu"],
+    "options": [
+      {"text": "9t³u⁴"},
+      {"text": "14t³u³"},
+      {"text": "14t³u⁴"},
+      {"text": "14t²u³"}
+    ],
+    "answer": 2
+  }
+]
+
+
+
+      }
+  ]
+}
